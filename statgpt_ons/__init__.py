@@ -12,6 +12,12 @@ from .metric_specs import (
 from .models import ONSObservation, ONSResponse, QueryIntent
 from .plugin import ONSDataTool, ToolArtifact
 from .query_handler import parse_query
+from .time_series_client import (
+    ONSTimeSeries,
+    ONSTimeSeriesClient,
+    ONSTimeSeriesError,
+    ONSTimeSeriesObservation,
+)
 
 __all__ = [
     "ONSDataFetcher",
@@ -23,6 +29,10 @@ __all__ = [
     "MetricValidation",
     "ONSObservation",
     "ONSResponse",
+    "ONSTimeSeries",
+    "ONSTimeSeriesClient",
+    "ONSTimeSeriesError",
+    "ONSTimeSeriesObservation",
     "QueryIntent",
     "QueryPolicy",
     "ToolArtifact",
